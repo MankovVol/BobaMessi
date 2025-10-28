@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <link rel="icon" type="image/png" href="favicon.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакти Boba Messi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="biography.html">Біографія</a></li>
+        <li><a href="statistics.html">Статистика</a></li>
+        <li><a href="contacts.html" class="active">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Контакти Boba Messi</h1>
+
+    <p class="contact-text">
+      Слідкуйте за Boba Messi у соціальних мережах 🌍<br>
+      Там найсвіжіші моменти, тренування та мотивація кожного дня!
+    </p>
+
+    <div class="social-links">
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/boba_messi10?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+         target="_blank" class="instagram" rel="noopener" aria-label="Instagram Boba Messi">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11a5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7a3.5 3.5 0 0 0 0-7zM18 6.5a1 1 0 1 1 0 2a1 1 0 0 1 0-2z"/>
+        </svg>
+        Instagram
+      </a>
+
+      <!-- TikTok -->
+      <a href="https://www.tiktok.com/@boba.messi.10?is_from_webapp=1&sender_device=pc"
+         target="_blank" class="tiktok" rel="noopener" aria-label="TikTok Boba Messi">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M21 8.5a6.5 6.5 0 0 1-4-1.4v7.1A6.7 6.7 0 1 1 10.6 7v2.4a3.9 3.9 0 1 0 2.7 3.7V2h2.5a6.5 6.5 0 0 0 5.2 6.5z"/>
+        </svg>
+        TikTok
+      </a>
+    </div>
+    
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Дякуємо! Повідомлення надіслано.');">
+  <input type="text" name="name" placeholder="Ваше ім’я" required>
+  <input type="email" name="email" placeholder="E-mail" required>
+  <textarea name="message" rows="4" placeholder="Повідомлення" required></textarea>
+  <button type="submit">Надіслати</button>
+</form>
+
+  </main>
+
+  <footer>
+    © <span id="year"></span> Boba Messi. Сайт у розробці 🛠️
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+
+
+
+
+
+

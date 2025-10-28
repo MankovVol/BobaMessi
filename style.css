@@ -1,0 +1,338 @@
+body {
+  background-color: #101820;
+  color: #ffffff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: #00bfff;
+  font-size: 36px;
+}
+
+p {
+  font-size: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+img {
+  width: 300px;
+  border-radius: 15px;
+  margin-top: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.5);
+}
+/* Навігаційне меню */
+nav {
+  background-color: #0a0f18;
+  padding: 15px 0;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #00bfff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+/* Таблиця — контрастні кольори тексту */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    text-align: center;
+    background-color: #f9f9f9;  /* світлий фон таблиці */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #222;
+    padding: 12px;
+    color: #222;               /* >>> темний текст, добре видно на світлому фоні */
+}
+
+th {
+    background-color: #333;
+    color: #f4f3f3;               /* заголовки білі на темному фоні */
+}
+
+tr:nth-child(even) {
+    background-color: #ffffff; /* трохи темніший рядок для читабельності */
+}
+/* Щоб графік гарно виднівся на темному тлі */
+.chart-container {
+  width: 80%;
+  max-width: 800px;
+  height: 400px;
+  margin: 40px auto;
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 20px;
+}
+.chart-caption {
+  text-align: center;
+  color: #00bfff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: -20px;
+  text-shadow: 0 0 8px rgba(0, 191, 255, 0.5);
+  letter-spacing: 0.5px;
+}
+/* Контакти */
+.contact-text {
+  text-align: center;
+  font-size: 18px;
+  color: #fff;
+  margin: 20px 0 40px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 12px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0,191,255,0.5);
+  background: #00bfff;
+}
+
+.social-links a:hover {
+  background: #0095cc;
+  transform: translateY(-3px);
+}
+
+/* Окремі кольори для соцмереж */
+a.instagram {
+  background: linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);
+  box-shadow: 0 0 10px rgba(250,126,30,0.6);
+}
+
+a.tiktok {
+  background: linear-gradient(45deg,#25f4ee,#fe2c55);
+  box-shadow: 0 0 10px rgba(254,44,85,0.6);
+}
+/* Центруємо абзац і обмежуємо ширину */
+.contact-text {
+  max-width: 800px;
+  margin: 20px auto 40px; /* центр по горизонталі */
+  text-align: center;
+  font-size: 18px;
+  color: #fff;
+}
+
+/* Контейнер кнопок */
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* Кнопки */
+.social-links a {
+  display: inline-flex;           /* щоб іконка і текст були по центру в ряд */
+  align-items: center;
+  justify-content: center;
+  gap: 10px;                      /* відстань між іконкою і текстом */
+  min-width: 180px;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 0 10px rgba(0,191,255,0.4);
+  transition: transform .2s ease, filter .2s ease;
+}
+
+.social-links a:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+/* Фірмові фони */
+a.instagram {
+  background: linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);
+  box-shadow: 0 0 10px rgba(250,126,30,0.6);
+}
+
+a.tiktok {
+  background: linear-gradient(45deg,#25f4ee,#fe2c55);
+  box-shadow: 0 0 10px rgba(254,44,85,0.6);
+}
+
+/* Адаптив */
+
+@media (max-width: 600px) {
+  .social-links a { min-width: 140px; font-size: 16px; padding: 10px 16px; }
+}
+.social-links a:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+  box-shadow: 0 0 16px rgba(0,191,255,0.5);
+}
+figure {
+  text-align: center;
+  margin-top: 20px;
+}
+
+figcaption {
+  color: #9ecfe8;
+  font-style: italic;
+  margin-top: 8px;
+}
+/* ---- Футер ---- */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  text-align: center;
+  color: #9ecfe8;
+  opacity: 0.9;
+  padding: 15px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+#toTop{
+  position:fixed; right:24px; bottom:24px; display:none; z-index:999;
+  padding:10px 14px; border:0; border-radius:10px; cursor:pointer;
+  background:#00bfff; color:#001820; font-weight:800; box-shadow:0 6px 22px rgba(0,191,255,.35);
+}
+#toTop:hover{ filter:brightness(1.08); transform:translateY(-2px); }
+img{transition:transform .25s ease, box-shadow .25s ease;}
+img:hover{transform:scale(1.02); box-shadow:0 12px 40px rgba(0,191,255,.15);}
+
+.contact-form {
+  max-width: 520px;
+  margin: 26px auto 60px;
+  display: grid;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: #0e1c25;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #eaf6ff;
+  outline: none;
+  font-size: 16px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #00bfff;
+  box-shadow: 0 0 0 3px rgba(0, 191, 255, .15);
+}
+
+.contact-form button {
+  background: #00bfff;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-weight: 800;
+  color: #001820;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.contact-form button:hover {
+  filter: brightness(1.05);
+  transform: translateY(-2px);
+}
+/* Галерея у біографії */
+.bio-gallery {
+  display: grid;
+  grid-template-columns: repeat( auto-fit, minmax(260px, 1fr) );
+  gap: 22px;
+  margin: 28px auto 10px;
+  max-width: 1000px;
+}
+
+.bio-media {
+  background: #0f1a22;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 8px 30px rgba(0,191,255,.08);
+}
+
+.bio-media img,
+.bio-media video,
+.bio-media .media-embed {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+  box-shadow: 0 0 18px rgba(0,191,255,.12);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.bio-media img:hover,
+.bio-media video:hover,
+.bio-media .media-embed:hover {
+  transform: scale(1.01);
+  box-shadow: 0 14px 40px rgba(0,191,255,.18);
+}
+
+.bio-media figcaption {
+  color: #9ecfe8;
+  font-style: italic;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Респонсив для YouTube: 16:9 */
+.media-embed {
+  position: relative;
+  aspect-ratio: 16 / 9; /* сучасні браузери */
+  background: #0b141a;
+}
+.media-embed iframe {
+  position: absolute; inset: 0; width: 100%; height: 100%; border: 0;
+}
+
+/* дрібні екрани */
+@media (max-width: 560px) {
+  .bio-gallery { gap: 16px; }
+  .bio-media { padding: 12px; }
+}
+
+

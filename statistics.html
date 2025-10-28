@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статистика Boba Messi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="biography.html">Біографія</a></li>
+            <li><a href="statistics.html" class="active">Статистика</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Статистика Boba Messi</h1>
+    <table>
+        <tr>
+            <th>Сезон</th>
+            <th>Команда</th>
+            <th>Матчі</th>
+            <th>Голи</th>
+            <th>Асисти</th>
+        </tr>
+        <tr>
+            <td>2021/2022</td>
+            <td>FC Kryvyi Pir</td>
+            <td>28</td>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>2022/2023</td>
+            <td>FC Kryvyi Pir</td>
+            <td>30</td>
+            <td>3</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>2023/2024</td>
+            <td>FC Kryvyi Pir</td>
+            <td>32</td>
+            <td>4</td>
+            <td>5</td>
+        </tr>
+    </table>
+    <!-- Полотно для графіка -->
+<div class="chart-container">
+    <canvas id="statsChart"></canvas>
+</div>
+
+<p class="chart-caption">Динаміка голів та асистів Boba Messi за сезони
+</p>
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+<script>
+(function () {
+  const el = document.getElementById('statsChart');
+
+  if (!window.Chart) {
+    el.insertAdjacentHTML(
+      'beforebegin',
+      '<p style="text-align:center;color:#ff8a8a;margin-top:20px">Не вдалося завантажити Chart.js. Перевір інтернет і онови сторінку (Ctrl+F5).</p>'
+    );
+    return;
+  }
+
+  const data = {
+    labels: ['2021/2022', '2022/2023', '2023/2024'],
+    datasets: [
+      {
+        label: 'Голи',
+        data: [1, 3, 4],
+        backgroundColor: 'rgba(0,191,255,0.6)',
+        borderColor: 'rgba(0,191,255,1)',
+        borderWidth: 1
+      },
+      {
+        label: 'Асисти',
+        data: [2, 2, 5],
+        backgroundColor: 'rgba(255,206,86,0.6)',
+        borderColor: 'rgba(255,206,86,1)',
+        borderWidth: 1
+      }
+    ]
+  };
+
+  new Chart(el, {
+    type: 'bar',
+    data,
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: {
+          beginAtZero: true,
+          ticks: { color: '#fff' },
+          grid: { color: 'rgba(255,255,255,0.1)' }
+        },
+        x: {
+          ticks: { color: '#fff' },
+          grid: { color: 'rgba(255,255,255,0.08)' }  // ← без бектиків
+        }
+      },
+      plugins: {
+        legend: { labels: { color: '#fff' } },
+        tooltip: { enabled: true }
+      }
+    }
+  });
+})();
+</script>
+</main>
+</body>
+<footer style="margin-top:60px; text-align:center; color:#9ecfe8; opacity:.9;">
+  © <span id="year"></span> Boba Messi. Сайт у розробці 🛠️
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+

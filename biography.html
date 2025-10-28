@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <link rel="icon" type="image/png" href="favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Біографія Boba Messi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+    <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="biography.html" class="active">Біографія</a></li>
+        <li><a href="statistics.html">Статистика</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+
+    </ul>
+</nav>
+  </header>
+
+  <main>
+    <h1>Біографія Boba Messi</h1>
+    <p>
+      Boba Messi народився у невеликому місті Кривий Ріг, де з дитинства мріяв стати легендарним футболістом.
+      Його шлях був нелегким, але завдяки праці, таланту і любові до гри, він досяг вершини. 
+      Його найбільша мрія це зустрітися з такою людиною як Богдан Гришко, Боба дуже любить та цінує його.
+    </p>
+    <p>
+      Сьогодні Boba Messi надихає мільйони фанатів своїм прикладом, демонструючи, що мрії здійснюються.
+    </p>
+    <img src="boba-messi3.jpg" alt="Boba Messi">
+    <section class="bio-gallery">
+
+  <!-- Фото з підписом -->
+  <figure class="bio-media">
+    <img src="match-boba.jpg" alt="Boba Messi на Матчі" loading="lazy">
+    <figcaption>📸 Фанат Алієв захотів сфотаграфуватись з Бобою</figcaption>
+  </figure>
+
+  <!-- Ще одне фото -->
+  <figure class="bio-media">
+    <img src="boba-messi4.jpg" alt="Boba Messi без нагороди" loading="lazy">
+    <figcaption>🏆 Я можу навіть труси зняти, щоб зустрітися з Гришком</figcaption>
+  </figure>
+
+  <!-- Відео з файлу -->
+  <figure class="bio-media">
+    <video controls preload="metadata" poster="boba-video-poster.jpg">
+      <source src="boba9.mp4" type="video/mp4">
+      Ваш браузер не підтримує відео.
+    </video>
+    <figcaption>⚽ Майже гол з дальньої дистанції (френдлі-матч)</figcaption>
+  </figure>
+
+  <!-- Відео з YouTube -->
+  <figure class="bio-media">
+  <div class="media-embed">
+    <iframe 
+      src="https://www.youtube.com/embed/KpoCmCkgclw"
+      title="Boba Messi highlights"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <figcaption>🎥 Найяскравіші моменти Boba Messi</figcaption>
+</figure>
+
+</section>
+  </main>
+</body>
+
+<button id="toTop" aria-label="Повернутися нагору">↑</button>
+<script>
+  const btn = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    btn.style.display = (window.scrollY > 400) ? 'block' : 'none';
+  });
+  btn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+</script>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+<figure>
+  <img src="boba-messi2.jpg" alt="Boba Messi під час тренування">
+  <figcaption>📸 Золотий м'яч</figcaption>
+</figure>
+
+<footer style="margin-top:60px; text-align:center; color:#9ecfe8; opacity:.9;">
+  © <span id="year"></span> Boba Messi. Сайт у розробці 🛠️
+</footer>
